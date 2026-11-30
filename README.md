@@ -6,8 +6,9 @@
 <h1>Hi! I'm AnaRamil</h1>
 
 <h2>📚 Technical Skills </h2>
-  <p> ✨ IT professional with a degree in Information Systems and a specialization degree in Information Security from Anhanguera Educational College.
-      IT Support:  Level 1 and Level 2 (inventory, access control, security policies, local network support, and IoT). Currently transitioning to Full Stack Development.</p>
+  <p> ✨ IT professional with a degree in Information Systems and a specialization degree in Information Security from Anhanguera Educational College.</p>
+  <p>Technology professional with over 10 years of solid experience in infrastructure, networking, systems administration, and strategic IT support, ensuring the stability, security, and scalability of corporate operations and incident management.</p>
+  <p>Currently, I am specializing in Full Stack development through Rocketseat and working on projects involving AI automation, LLMs, no-code/low-code platforms, and automation tools. I'm proficient in Agile methodologies and Design Thinking, as well as various programming languages ​​and frameworks, including JavaScript, Python, Java, TypeScript, Tailwind, React, Node.js, Flutter, Spring Boot, APIs, SQL, and AI engineering.</p>
 
  <h2> Services Offered: </h2> 
    <p> | Full Stack Development | APIs | Automation | AI | IT Service Management | Databases & SQL | Data Analysis |</p>
