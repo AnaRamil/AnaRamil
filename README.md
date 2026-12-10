@@ -61,10 +61,9 @@
       Analysis of Anhanguera services on mobile devices. Study focused on user experience (UX) and accessibility in mobile applications, proposing improvements to the interface.
   </p>
   
- <h2> Read Full Article : </h2>
+ <h2> Read articles, view the resume, and explore projects </h2>
  
- <p> Research and Study on the Usability of Mobile Applications - https://github.com/AnaRamil/AnaRamil/blob/3c881b60a691c7683fbfba1b1acaa1b6eb9e8440/Usabilidade%20para%20dispositivos%20m%C3%B3veis%20-%20Ana%20Paula%20-%2003-12-2013.jpg
-</p>
+ https://anaramil.github.io/Portifolio/
 
 ---
 
